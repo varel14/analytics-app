@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest *)",
+      "Bash(pnpm add *)",
+      "Bash(node -e \"const p=require\\('./node_modules/shadcn/package.json'\\); console.log\\('version:', p.version\\); console.log\\('exports:', JSON.stringify\\(p.exports, null, 2\\)\\)\")"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "shadcn"
+  ]
+}

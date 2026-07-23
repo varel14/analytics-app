@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules
+/pnp
+/pnp.js
+
+# Next.js Build and Cache
+/.next/
+/out/
+
+# Production Build
+/build
+
+# Testing Coverage
+/coverage
+
+# Debugging and Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local Environment Variables (Keep secrets out of Git)
+.env*.local
+.env
+.env.production
+.env.development
+
+# Vercel Deployment Previews
+.vercel
+
+# TypeScript Type Generation
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE / System Files
+.DS_Store
+.vscode/
+.idea/
